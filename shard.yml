@@ -1,0 +1,10 @@
+name: ara3405
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Herbs Bed Planner — plans how many herb pots fit a bed from length, width, spacing and a reserve margin (ARA 3405, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3405:
+    main: src/main.cr
